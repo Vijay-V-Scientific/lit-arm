@@ -1,0 +1,11 @@
+# LitSim is a private repo (not on PyPI): pip clones it from GitHub, so you
+# must be authenticated first. Either  `gh auth login`  (GitHub CLI)  or set
+#   GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=url.https://x-access-token:$GITHUB_TOKEN@github.com/.insteadOf GIT_CONFIG_VALUE_0=https://github.com/
+# Or install a local build:  pip install /path/to/litsim
+git+https://github.com/Vijay-V-Scientific/litsim.git
+
+mujoco>=3.1
+numpy>=1.24
+scipy>=1.10
+# robot model assets (URDF/MJCF for the robot used by this example)
+mujoco-menagerie>=2026.1
